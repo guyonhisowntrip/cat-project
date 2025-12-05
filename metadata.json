@@ -1,0 +1,7 @@
+{
+  "name": "WhiskerWise",
+  "description": "The one-stop intelligent companion for modern pet parents. Track nutrition, analyze food, and get AI-powered advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
